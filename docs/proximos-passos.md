@@ -1,8 +1,40 @@
 # Próximos passos
 
-Estado em 06/11/2026.
+Estado em 10/11/2026.
 
 ## Onde paramos (leia primeiro)
+
+### Estado em 10/11/2026: planilha de papilas devolvida pela Denise
+
+Cópia em `Claude outputs/vocabulario_Denise_20261110/`. 98 regras novas em
+`inst/vocabulario_decisoes.csv`; `corrigir()` mudou 138 células de papilas
+(42 marginais, 96 submarginais). Estados: marginais de 83 para 74,
+submarginais de 102 para 88. Backup: `Planilha_girinos_corrigida_antes_20261110.xlsx`.
+
+- **A maioria das 83 notas não é erro.** Ela revisou supondo que tudo vinha do
+  livro, e anotou "no livro é X; o dado é de Pezzuti et al. 2021" etc. A
+  planilha de papilas agrupava por valor e não mostrava a fonte (defeito da
+  planilha que eu mandei). Na planilha do livro cada fonte é um registro, e o
+  registro do livro já tem o valor que ela cita (conferido em *Hylodes babax*,
+  *Ololygon longilinea*, *O. ariadne*, *Rhinella diptycha* e outros). Essas
+  notas não mudam dado; a redação padronizada foi aplicada.
+- **Aplicado como ela escreveu na nota (10 descrições do livro):** ex.
+  `biseriate and alternated lateroanteriorly` (*Phyllodytes luteolus*),
+  `uniseriate and uniseriate alternated posteriorly` (5 espécies),
+  `scattered lateroanteriorly`, `row lateroposteriorly`. `agglomerate` →
+  `aggregated` (sinônimo, 6 registros de Conte et al. 2007). Uma edição na coluna
+  amarela: `uniseriate anteriorly and alternated lateroposteriorly`.
+- **Ficou como está:** `uniseriate, alternated lateral and posterior`
+  (*Physalaemus orophilus*): a nota repete o valor atual.
+- **Em aberto:** *Dendropsophus haddadi*, onde ela pediu para acrescentar "lateral
+  papillae partially fused forming a dermal ridge"; falta decidir a redação.
+  *Ololygon catharinae*: biseriado em 10% dos girinos (Conte et al. 2007), ela
+  pergunta como tratar.
+- **68 registros de papilas sem `Source of information`:** 64 com eventID
+  `10.1163/156853807780202387` (a Denise os atribui a Conte et al. 2007) e 4 do
+  livro. Não preenchi.
+- `valores_aceitos` das papilas em `inst/traits.csv` continuam a lista antiga
+  (traits em `revisar`).
 
 ### Estado em 06/11/2026: respostas da Denise por email
 
